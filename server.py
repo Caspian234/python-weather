@@ -29,8 +29,10 @@ def weather():
         "weather.html",
         title=weather_data["name"],
         status=weather_data["weather"][0]["description"].capitalize(),
-        temp=f"{weather_data['main']['temp']:.if}",
-        feels_like=f"{weather_data['main']['feels_like']:.if}"
+        temp=f"{weather_data['main']['temp']:.1f}",
+        feels_like=f"{weather_data['main']['feels_like']:.1f}",
+        humidity=f"{weather_data['main']['humidity']}%",
+        wind=f"{weather_data['wind']['speed']} mph"
     )
 
 

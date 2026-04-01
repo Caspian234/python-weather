@@ -6,7 +6,7 @@ import os
 load_dotenv()
 
 
-def get_current_weather(city="Lagos City"):
+def get_current_weather(city="Kansas City"):
     
     requests_url = f'http://api.openweathermap.org/data/2.5/weather?appid={os.getenv("API_KEY")}&q={city}&units=imperial'
 
@@ -27,4 +27,4 @@ if __name__=="__main__":
     weather_data = get_current_weather(city)
 
     print("\n")
-    pprint(get_current_weather(city))
+    pprint(weather_data(city))
